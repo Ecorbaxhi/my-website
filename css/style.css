@@ -236,7 +236,7 @@ img {
   width: 220px;
   height: 220px;
   flex-shrink: 0;
-  border-radius: 50%;
+  border-radius: 8px;
   overflow: hidden;
   box-shadow: 0 10px 40px rgba(226, 114, 91, 0.25);
 }
