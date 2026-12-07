@@ -233,8 +233,8 @@ img {
 }
 
 .hero-image {
-  width: 200px;
-  height: 200px;
+  width: 220px;
+  height: 220px;
   flex-shrink: 0;
   border-radius: 50%;
   overflow: hidden;
