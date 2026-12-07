@@ -227,7 +227,22 @@ img {
 .hero-name {
   font-size: 3.2rem;
   font-weight: 700;
-  margin-bottom: 8px;
+  margin-bottom: 24px;
+}
+
+.hero-image {
+  width: 220px;
+  height: 220px;
+  margin: 0 auto 24px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(226, 114, 91, 0.25);
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .hero-title {
@@ -288,10 +303,10 @@ img {
 
 /* ===== About ===== */
 .about-content {
-  display: grid;
-  grid-template-columns: 300px 1fr;
-  gap: 50px;
-  align-items: center;
+  display: flex;
+  justify-content: center;
+  max-width: 700px;
+  margin: 0 auto;
 }
 
 .about-image img {
