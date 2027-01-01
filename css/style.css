@@ -396,6 +396,11 @@ img {
   color: var(--color-text-light);
 }
 
+.experience-details ul {
+  margin-top: 8px;
+  color: var(--color-text-light);
+}
+
 .experience-title-row {
   display: flex;
   justify-content: space-between;
